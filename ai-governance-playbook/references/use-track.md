@@ -133,7 +133,7 @@ Require review when the output:
 
 The reviewer is accountable for the result. "The AI wrote it" is not a defense your company can use.
 
-Decisions about people deserve extra care. Several laws regulate automated decisions in employment, credit and similar areas, and the requirements differ by jurisdiction. Check `regulatory-status.md` before deploying AI in these uses.
+Decisions about people deserve extra care. Several laws regulate automated decisions in employment, credit and similar areas, and the requirements differ by jurisdiction. Check the current requirements in each jurisdiction before deploying AI in these uses.
 
 ## 9. The acceptable-use policy
 
@@ -164,6 +164,6 @@ An auditor or customer will ask for proof, so collect it as you go:
 
 - **ISO 42001** expects a policy, defined roles, an inventory, risk and impact assessment, controls over how AI systems are used, and oversight of third parties. Everything above produces that evidence.
 - **NIST AI RMF**: the inventory and classification are Map, the assessments are Measure, the controls and reviews are Manage, and ownership and policy are Govern.
-- **EU AI Act**: as a deployer you are expected to make sure staff have enough AI literacy for what they do. For high-risk systems, deployers also have duties around following the provider's instructions, human oversight, monitoring and record-keeping. Dates and scope are in `regulatory-status.md`.
+- **EU AI Act**: as a deployer you are expected to make sure staff have enough AI literacy for what they do. For high-risk systems, deployers also have duties around following the provider's instructions, human oversight, monitoring and record-keeping. Verify dates and scope before stating them.
 
-For requirement-level mapping, see `crosswalk.md`.
+This file does not map the frameworks requirement by requirement.

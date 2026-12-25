@@ -50,7 +50,7 @@ For each feature, record:
 - **Autonomy.** Does it suggest, or does it act? If it acts, on what, and can the action be undone?
 - **Data.** What it receives, including anything regulated.
 
-Then place it against the rules that scale with risk. The EU AI Act sorts uses into prohibited practices, high-risk systems, uses with transparency duties, and everything else. High-risk covers areas such as employment, education, credit, essential services and critical infrastructure. US state laws target some of the same areas in different ways. See `regulatory-status.md` for what currently applies and when.
+Then place it against the rules that scale with risk. The EU AI Act sorts uses into prohibited practices, high-risk systems, uses with transparency duties, and everything else. High-risk covers areas such as employment, education, credit, essential services and critical infrastructure. US state laws target some of the same areas in different ways. Verify what currently applies, and when, before stating it.
 
 Two outcomes matter most. If a feature lands near a prohibited practice, stop and get counsel involved. If it lands in a high-risk area, plan for a heavier set of duties and a longer timeline, and decide deliberately whether to build it.
 
@@ -164,4 +164,4 @@ Sections 3 through 9 above produce most of the evidence both certifications ask 
 - **NIST AI RMF**: classification is Map, testing is Measure, safeguards and incident handling are Manage.
 - **EU AI Act**: provider duties for high-risk systems include risk management, data governance, technical documentation, logging, human oversight, accuracy and robustness, and post-market monitoring. This file is organized so the records it produces feed those requirements.
 
-For requirement-level mapping, see `crosswalk.md`.
+This file does not map the frameworks requirement by requirement.

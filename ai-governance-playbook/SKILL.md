@@ -42,15 +42,10 @@ Read only what the question needs. Each file stands on its own.
 | File | Read it when |
 |---|---|
 | `references/start-here.md` | Someone is starting out, choosing a framework, or asking what to do first |
-| `references/crosswalk.md` *(not yet written)* | Mapping one framework's requirements to another's |
-| `references/regulatory-status.md` *(not yet written)* | Any question about effective dates or what a law currently requires |
 | `references/use-track.md` | Tool and data rules, vendor review, employee-owned AI, internal agents, acceptable use |
 | `references/build-track.md` | Product risk classification, provider duties, agent safeguards, testing, AIUC-1 readiness |
-| `references/shared-responsibility.md` *(not yet written)* | Who owns a control: model provider, vendor, or the company |
-| `references/audit-readiness.md` *(not yet written)* | Evidence, policies, customer questionnaires, certification prep |
-| `references/regulated-sectors.md` *(not yet written)* | Healthcare, federal and financial-services overlays |
 
-Until a file exists, answer from general knowledge, say that the playbook does not yet cover the topic in detail, and verify anything date-sensitive before stating it.
+These files do not cover everything. For requirement-by-requirement mapping between frameworks, current legal dates and duties, who owns a control across the model provider, the vendor and the company, audit evidence and certification preparation, and overlays for healthcare, federal and financial services, answer from general knowledge, say that the playbook does not cover the topic in detail, and verify anything date-sensitive before stating it.
 
 ## How to answer
 
@@ -65,7 +60,7 @@ Until a file exists, answer from general knowledge, say that the playbook does n
 Three things in this field move fast enough that a stored answer can be wrong:
 
 - **AIUC-1** is revised quarterly. State the version when you cite a requirement.
-- **US state AI laws** are being passed, amended, replaced and challenged. Check `regulatory-status.md` and its "last verified" date. If that date is more than 60 days old, or the file is missing, verify with a search before stating a date or duty.
+- **US state AI laws** are being passed, amended, replaced and challenged. Verify with a search before stating a date or duty.
 - **EU AI Act** application dates have been changed by later legislation. Treat any date from memory as unverified.
 
 If you cannot verify, say so and tell the reader what to check.

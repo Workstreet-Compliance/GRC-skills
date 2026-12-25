@@ -57,7 +57,7 @@ They answer different questions, so they stack.
 
 On the use track, AIUC-1 shows up in a different way: as evidence you can ask an agent vendor for.
 
-For requirement-level mapping, see `crosswalk.md`.
+This file does not map the frameworks requirement by requirement.
 
 ## 4. What regulation adds
 
@@ -67,7 +67,7 @@ Frameworks are voluntary. Laws are not. Two things to understand at the start.
 
 **Obligations follow the use case.** Most rules scale with risk. A drafting assistant and a system that screens job applicants are treated very differently. An inventory of use cases, with each one classified, is the foundation for every regulation you will face.
 
-US state laws vary in what they target: some focus on prohibited uses, some on automated decisions about people, some on developers of the largest models. Dates and requirements change often. Do not rely on memory for them. See `regulatory-status.md`.
+US state laws vary in what they target: some focus on prohibited uses, some on automated decisions about people, some on developers of the largest models. Dates and requirements change often. Do not rely on memory for them. Verify them before stating them.
 
 A sound ISO 42001 program does not make you compliant with any law by itself. It gives you the inventory, risk assessments, ownership and records that every one of these laws expects, so each new requirement becomes a mapping exercise.
 

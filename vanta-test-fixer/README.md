@@ -35,3 +35,5 @@ The skill follows the open Agent Skills format: a folder with a `SKILL.md` file,
 Practical guidance, not audit or legal advice. Not affiliated with or endorsed by Vanta.
 
 Version 0.2, December 2026.
+
+More about this skill: https://www.workstreet.com/ai-skills/vanta-test-fixer

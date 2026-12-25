@@ -116,3 +116,5 @@ Open an issue for a bug, a scenario you would like added, or a result that looks
 ## Version
 
 0.5, December 2026.
+
+More about this skill: https://www.workstreet.com/ai-skills/cyber-risk-quantifier
