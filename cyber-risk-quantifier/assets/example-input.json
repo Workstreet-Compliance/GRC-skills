@@ -1,0 +1,44 @@
+{
+  "currency": "USD",
+  "iterations": 50000,
+  "seed": 1,
+  "scale": {
+    "likelihood": [
+      {"label": "Rare", "up_to": 0.05},
+      {"label": "Unlikely", "up_to": 0.2},
+      {"label": "Possible", "up_to": 0.5},
+      {"label": "Likely"}
+    ],
+    "impact": [
+      {"label": "Low", "up_to": 50000},
+      {"label": "Medium", "up_to": 500000},
+      {"label": "High", "up_to": 2000000},
+      {"label": "Critical"}
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "EXAMPLE ONLY: former employee account used to reach customer records",
+      "threat_events": {"min": 0.5, "likely": 2, "max": 6},
+      "susceptibility": {"min": 0.02, "likely": 0.1, "max": 0.3},
+      "primary_loss": [
+        {"form": "response", "min": 20000, "likely": 60000, "max": 250000},
+        {"form": "productivity", "min": 0, "likely": 10000, "max": 80000}
+      ],
+      "secondary": {
+        "probability": {"min": 0.1, "likely": 0.3, "max": 0.6},
+        "loss": [
+          {"form": "fines and judgments", "p5": 25000, "p95": 900000},
+          {"form": "reputation (lost renewals)", "min": 0, "likely": 100000, "max": 750000}
+        ]
+      },
+      "treatments": [
+        {
+          "name": "Automate account removal from the HR system",
+          "annual_cost": 30000,
+          "susceptibility": {"min": 0.005, "likely": 0.02, "max": 0.08}
+        }
+      ]
+    }
+  ]
+}

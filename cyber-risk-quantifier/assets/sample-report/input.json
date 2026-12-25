@@ -1,0 +1,54 @@
+{
+  "currency": "USD",
+  "iterations": 100000,
+  "seed": 1,
+  "scale": {
+    "likelihood": [
+      {"label": "Rare", "up_to": 0.05},
+      {"label": "Unlikely", "up_to": 0.2},
+      {"label": "Possible", "up_to": 0.5},
+      {"label": "Likely"}
+    ],
+    "impact": [
+      {"label": "Low", "up_to": 50000},
+      {"label": "Medium", "up_to": 250000},
+      {"label": "High", "up_to": 1000000},
+      {"label": "Critical"}
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "Injected instructions make an AI assistant send customer data out",
+      "threat_events": {"min": 1, "likely": 4, "max": 12},
+      "susceptibility": {"min": 0.01, "likely": 0.05, "max": 0.2},
+      "primary_loss": [
+        {"form": "response", "min": 15000, "likely": 40000, "max": 150000},
+        {"form": "productivity", "min": 0, "likely": 5000, "max": 20000}
+      ],
+      "secondary": {
+        "probability": {"min": 0.4, "likely": 0.6, "max": 0.9},
+        "loss": [
+          {"form": "reputation (lost renewals)", "product": [
+            {"name": "customers affected", "min": 1, "likely": 5, "max": 40},
+            {"name": "share who leave", "min": 0.0, "likely": 0.1, "max": 0.3},
+            {"name": "revenue per customer", "min": 20000, "likely": 45000, "max": 120000},
+            2
+          ]},
+          {"form": "fines and judgments (contract claims)", "p5": 10000, "p95": 250000, "max": 1000000}
+        ]
+      },
+      "treatments": [
+        {
+          "name": "Remove send and write from connectors",
+          "annual_cost": {"min": 5000, "likely": 15000, "max": 40000},
+          "susceptibility": {"min": 0.002, "likely": 0.01, "max": 0.05}
+        },
+        {
+          "name": "Control layer with approval on sends",
+          "annual_cost": {"min": 40000, "likely": 60000, "max": 90000},
+          "susceptibility": {"min": 0.001, "likely": 0.005, "max": 0.03}
+        }
+      ]
+    }
+  ]
+}

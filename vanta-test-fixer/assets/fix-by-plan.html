@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{company}} fix-by plan</title>
+<style>
+  :root { --ink:#1a1d21; --muted:#5b6470; --line:#e2e5e9; --bg:#ffffff; --band:#f5f6f8; --accent:#1f4fd8; --warn:#b45309; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8eaed; --muted:#9aa3ae; --line:#2c3138; --bg:#14171a; --band:#1c2025; --accent:#8fb0ff; --warn:#f0b35a; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.05rem; margin: 32px 0 10px; }
+  .meta { color: var(--muted); font-size: .95rem; }
+  .facts { display:grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 20px 0 0; }
+  .fact { background: var(--band); border-radius: 8px; padding: 12px 14px; }
+  .fact span { display:block; color: var(--muted); font-size: .8rem; }
+  .fact strong { font-weight: 600; }
+  ol.week { padding-left: 1.2rem; margin: 0; }
+  ol.week li { margin: 6px 0; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: .8rem; white-space: nowrap; }
+  td.date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .needed { color: var(--warn); }
+  ul.plain { padding-left: 1.2rem; margin: 0; }
+  footer { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+  a { color: var(--accent); }
+  @media print { main { padding: 0; } .fact { border: 1px solid var(--line); } }
+</style>
+</head>
+<body>
+<main>
+  <h1>{{company}}: fix-by plan</h1>
+  <p class="meta">Prepared {{date_prepared}}</p>
+
+  <div class="facts">
+    <div class="fact"><span>Frameworks</span><strong>{{frameworks}}</strong></div>
+    <div class="fact"><span>Audit</span><strong>{{audit_type}}</strong></div>
+    <div class="fact"><span>Key dates</span><strong>{{key_dates}}</strong></div>
+    <div class="fact"><span>Needs attention</span><strong>{{item_count}}</strong></div>
+  </div>
+
+  <h2>Where things stand</h2>
+  <p>{{status_summary}}</p>
+
+  <h2>This week</h2>
+  <ol class="week">
+    <li>{{action_1}} <span class="meta">({{owner_1}})</span></li>
+    <li>{{action_2}} <span class="meta">({{owner_2}})</span></li>
+    <li>{{action_3}} <span class="meta">({{owner_3}})</span></li>
+  </ol>
+
+  <h2>Fix by</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Fix by</th><th>What to fix</th><th>Tests cleared</th><th>Owner</th><th>Status</th></tr></thead>
+    <tbody>
+      <!-- Repeat this row. Use class="needed" on a cell that says "date needed" or "owner needed". -->
+      <tr><td class="date">{{fix_by}}</td><td>{{what_to_fix}}</td><td class="num">{{tests_cleared}}</td><td>{{owner}}</td><td>{{status}}</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Started now, finished later</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Item</th><th>Start</th><th>Expected finish</th><th>Owner</th></tr></thead>
+    <tbody>
+      <tr><td>{{long_item}}</td><td class="date">{{start}}</td><td class="date">{{finish}}</td><td>{{owner}}</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Scoped out or deactivated</h2>
+  <div class="scroll">
+  <table>
+    <thead><tr><th>Item</th><th>Reason</th><th>Approved by</th><th>Auditor confirmed</th></tr></thead>
+    <tbody>
+      <tr><td>{{scoped_item}}</td><td>{{reason}}</td><td>{{approver}}</td><td>{{auditor_confirmed}}</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Questions for the auditor</h2>
+  <ul class="plain">
+    <li>{{auditor_question}}</li>
+  </ul>
+
+  <footer>
+    Made with the Vanta test fixer skill from <a href="https://www.workstreet.com/?utm_source=skill&utm_medium=referral&utm_campaign=vanta-test-fixer-plan">Workstreet</a>. Guidance only. Confirm scope and evidence decisions with your auditor.
+  </footer>
+</main>
+</body>
+</html>
