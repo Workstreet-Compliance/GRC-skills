@@ -16,11 +16,19 @@ Free AI skills for GRC and security teams, written and maintained by [Workstreet
 
 ## Install
 
-Each folder is one skill. Download the folder and add it to an AI assistant that supports Agent Skills. Each skill's page on workstreet.com has the steps.
+Download a skill as a zip from the [latest release](https://github.com/Workstreet-Compliance/GRC-skills/releases/latest). There is one zip per skill. Leave it zipped.
+
+- **Claude:** open Plugins in the sidebar, choose Add, then upload the zip.
+- **ChatGPT:** open Plugins, go to the Skills tab, choose Add, then "Upload from your computer". Skills are available on Business, Enterprise, Healthcare and Edu plans.
+- **Grok:** open Skills and use Import to add the zip.
+- **Claude Code and other coding agents:** unzip it and put the folder in the agent's skills directory, for example `.claude/skills/`.
+- **Other assistants:** open the skill's `SKILL.md`, copy it and paste it into a chat.
+
+Each skill's page on workstreet.com has the same steps.
 
 ## Versions
 
-Each skill has its own version, stated at the end of its SKILL.md and in its CHANGELOG.md. Releases are tagged as `<skill>-v<version>`, for example `vanta-test-fixer-v0.2`.
+Each skill has its own version, stated at the end of its SKILL.md and in its CHANGELOG.md. Each version is tagged as `<skill>-v<version>`, for example `vanta-test-fixer-v0.2`. The "Release skill zips" workflow in the Actions tab adds the tags and publishes the zips.
 
 ## License
 
