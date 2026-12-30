@@ -13,9 +13,9 @@ Free AI skills for GRC and security teams, written and maintained by [Workstreet
 | [Cyber Risk Quantifier](cyber-risk-quantifier/) | Put a dollar range on a cyber or AI risk with a FAIR-based method. | 0.5 | [Details](https://www.workstreet.com/ai-skills/cyber-risk-quantifier) |
 | [Cyber Risk Reporting](cyber-risk-reporting/) | Report cyber and AI risk to executives and the board. | 0.3 | [Details](https://www.workstreet.com/ai-skills/cyber-risk-reporting) |
 | [Risk Register Builder](risk-register-builder/) | Build or repair a security and AI risk register, with owners and treatment decisions. | 0.1 | [Details](https://www.workstreet.com/ai-skills/risk-register-builder) |
-| [Pen Test Report Explainer](pen-test-report-explainer/) | Turn a penetration test report into a fix order, tickets and wording for customers and auditors. | 0.1 | [Details](https://www.workstreet.com/ai-skills) |
-| [Framework Adder](framework-adder/) | Add ISO 27001 or HIPAA to a SOC 2 program: what carries over, what is new and the order of work. | 0.1 | [Details](https://www.workstreet.com/ai-skills) |
-| [Vanta MCP Starter](vanta-mcp-starter/) | Connect an AI assistant to Vanta safely and get useful work from it in the first hour. | 0.1 | [Details](https://www.workstreet.com/ai-skills) |
+| [Pen Test Report Explainer](pen-test-report-explainer/) | Turn a penetration test report into a fix order, tickets and wording for customers and auditors. | 0.1 | [Details](https://www.workstreet.com/ai-skills/pen-test-report-explainer) |
+| [Framework Adder](framework-adder/) | Add ISO 27001 or HIPAA to a SOC 2 program: what carries over, what is new and the order of work. | 0.1 | [Details](https://www.workstreet.com/ai-skills/framework-adder) |
+| [Vanta MCP Starter](vanta-mcp-starter/) | Connect an AI assistant to Vanta safely and get useful work from it in the first hour. | 0.1 | [Details](https://www.workstreet.com/ai-skills/vanta-mcp-starter) |
 | [DSAR Inbox Manager](dsar-inbox-manager/) | Run a small company's privacy request inbox. | 0.1 | [Details](https://www.workstreet.com/ai-skills/dsar-inbox-manager) |
 
 ## Install
