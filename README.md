@@ -12,7 +12,7 @@ Free AI skills for GRC and security teams, written and maintained by [Workstreet
 | [AI Governance Playbook](ai-governance-playbook/) | Practical guidance for using, building and selling AI securely. | 0.1 | [Details](https://www.workstreet.com/ai-skills/ai-governance-playbook) |
 | [Cyber Risk Quantifier](cyber-risk-quantifier/) | Put a dollar range on a cyber or AI risk with a FAIR-based method. | 0.5 | [Details](https://www.workstreet.com/ai-skills/cyber-risk-quantifier) |
 | [Cyber Risk Reporting](cyber-risk-reporting/) | Report cyber and AI risk to executives and the board. | 0.3 | [Details](https://www.workstreet.com/ai-skills/cyber-risk-reporting) |
-| [Risk Register Builder](risk-register-builder/) | Build or repair a security and AI risk register, with owners and treatment decisions. | 0.1 | [Details](https://www.workstreet.com/ai-skills) |
+| [Risk Register Builder](risk-register-builder/) | Build or repair a security and AI risk register, with owners and treatment decisions. | 0.1 | [Details](https://www.workstreet.com/ai-skills/risk-register-builder) |
 | [DSAR Inbox Manager](dsar-inbox-manager/) | Run a small company's privacy request inbox. | 0.1 | [Details](https://www.workstreet.com/ai-skills/dsar-inbox-manager) |
 
 ## Install

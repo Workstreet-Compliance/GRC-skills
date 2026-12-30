@@ -34,7 +34,7 @@ Ask it things like:
 
 The skill follows the open Agent Skills format: a folder with a `SKILL.md` file. Add the folder to any tool that reads that format. In Claude Code, place it under `.claude/skills/`.
 
-More about this skill: https://www.workstreet.com/ai-skills
+More about this skill: https://www.workstreet.com/ai-skills/risk-register-builder
 
 ## Limits
 
